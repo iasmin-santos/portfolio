@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Portfolio | Ismi</title>
+</head>
+<body>
+    <!-- START HEADER ----------------------->
+    <header class="header" id="home-section">
+
+        <a href="#" data-target="home-section"><i id="icon" class="fa-duotone fa-solid fa-cat"></i></a>   
+
+        <main>
+           <a href="index.html"><span>welcome to</span><p>my portfolio</p></a>
+        </main>
+        
+        <ul>
+            <li><a href="#" data-target="work-section">Work</a></li>
+            <li><a href="#" data-target="about-section">About</a></li>
+            <li><a href="#" data-target="contact-section">Contact</a></li>
+        </ul>
+
+    </header>
+    <!-- END HEADER --------------------------->
+
+    <!-- START SECTION WELCOME ------------------>
+    <section class="welcome">
+        <img src="./assets/eu.png" alt="">
+
+        <div class="content">
+            <p>Developer & Design UX</p>
+            <h1>Iasmin Evelin</h1>
+        </div>
+        <div class="copyright">
+            © Code by Iasmin Evelin
+        </div>
+    </section>
+    <!-- END SECTION WELCOME ------------------>
+
+    <!-- START SECTION work ------------------>
+    <section class="work" id="work-section">
+
+        <i class="icon github fa-brands fa-github"></i>
+        <i class="icon html fa-brands fa-html5"></i>
+        <i class="icon css fa-brands fa-css3-alt"></i>
+        <i class="icon js fa-brands fa-square-js"></i>
+
+        <div class="exp-text">
+            <h2>Open to work!</h2>
+            <p>
+                I am currently looking for new job opportunities, either hybrid or fully remote.
+                I am especially interested in internships, as they allow me to expand my professional experience 
+                and put my technical skills into practice. I am motivated to learn, grow, and contribute to real projects while continuously improving my knowledge!
+            </p>
+            <button id="b-rest"><a href="https://www.linkedin.com/in/iasmin-pedrosa-santos-75a1512ab/">Get in touch</a></button>
+
+        </div>
+
+    </section>
+    <!-- END SECTION work ------------------>
+
+    <!-- START SECTION ABOUT ------------------>
+    <section class="about" id="about-section">
+
+        <article>
+            <img src="./assets/IMG_5874.JPG" alt="">
+        </article>
+        <aside>
+            <span>Learning, growing, evolving</span>
+            <h4>Academic Background</h4>
+            <p>I completed a technical high school program in Systems Development, where I built a strong foundation in 
+                programming, logic, and software development. Currently, I am pursuing a degree in Computer Science at the Federal Institute of Minas Gerais, 
+                where I continue to deepen my knowledge in technology, problem-solving, and computing fundamentals.</p>
+            <button id="b-rest"><a href="https://www.linkedin.com/in/iasmin-pedrosa-santos-75a1512ab/">More</a></button>
+        </aside>
+
+    </section>
+    <!-- END SECTION ABOUT ------------------->
+
+    <!-- START SECTION ABOUT ------------------>
+    <section class="contact" id="contact-section">
+
+        
+        <aside>
+            <span>Say hello</span>
+            <h4>Get in Touch!</h4>
+            <p>I’m always open to new opportunities and collaborations.
+                Feel free to reach out if you’d like to connect, work together, or talk about technology, projects, or ideas.</p>
+        </aside>
+        <aside>
+            <form id="cadastroForm">
+                <div class="form-group">
+                    <label for="nome">Name:</label>
+                    <input type="text" id="nome" required>
+                    <div id="nomeErro" class="error-message"></div>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" required>
+                    <div id="emailErro" class="error-message"></div>
+                </div>
+                <button type="submit">Register</button>
+            </form>
+        </aside>
+    </section>
+    <!-- END SECTION ABOUT ------------------->
+    
+    <footer>
+        <div class="menu">
+            <ul>
+                <li>
+                    <a href="https://github.com/iasmin-santos" target="_blank">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.linkedin.com/in/iasmin-pedrosa-santos-75a1512ab/" target="_blank">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                </li>
+
+                <li class="email-item">
+                    <a href="mailto:eiasmin.santos@gmail.com">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span class="email-text">eiasmin.santos@gmail.com</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </footer>
+
+
+    <script src="https://kit.fontawesome.com/4d6649f98c.js" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>
